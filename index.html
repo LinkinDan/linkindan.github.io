@@ -1,117 +1,297 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HygieneLife</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.cdnfonts.com/css/open-dyslexic" rel="stylesheet">
-    <link rel="icon" type="image/x-icon" href="materiale/favicon.png">
-
-    <style>
-        @import url('https://fonts.cdnfonts.com/css/open-dyslexic');
-    </style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio di Daniele Macchiarini — Dottore Magistrale in Informatica Umanistica. UX Research, Accessibilità Digitale, Tecnologie Assistive e Sviluppo Frontend.">
+  <title>Daniele Macchiarini — UX, Accessibilità & Frontend Development</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.cdnfonts.com/css/opendyslexic" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>        
-        <div id="menu">
-            <div class="logo"><a href="index.html">HygieneLife</a></div>
-            <ul class="nav-links">
-                <li><a href="about.html">About</a></li>
-                <li><a href="HygieneLife.pdf">Presentazione</a></li>
+  <a href="#main-content" class="skip-link">Vai direttamente al contenuto principale</a>
+
+  <!-- Barra Strumenti di Accessibilità -->
+  <aside class="a11y-bar" aria-label="Opzioni di accessibilità visiva">
+    <div class="container a11y-bar__inner">
+      <span class="a11y-bar__label">Accessibilità:</span>
+      <div class="a11y-bar__controls" role="group" aria-label="Controlli tipografia e contrasto">
+        <label for="font-select" class="sr-only">Seleziona carattere tipografico</label>
+        <select id="font-select" class="a11y-control">
+          <option value="default">Font: Standard (Inter)</option>
+          <option value="hyperlegible">Font: Atkinson Hyperlegible</option>
+          <option value="dyslexic">Font: OpenDyslexic</option>
+        </select>
+
+        <button type="button" id="font-decrease" class="a11y-control" aria-label="Riduci dimensione testo">A-</button>
+        <button type="button" id="font-reset" class="a11y-control" aria-label="Ripristina dimensione testo predefinita">A</button>
+        <button type="button" id="font-increase" class="a11y-control" aria-label="Aumenta dimensione testo">A+</button>
+
+        <button type="button" id="contrast-toggle" class="a11y-control" aria-pressed="false">
+          Alto Contrasto
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Navigazione Principale -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#" class="site-logo">Daniele Macchiarini</a>
+      <nav aria-label="Navigazione principale">
+        <ul class="nav-list">
+          <li><a href="#approccio">01. Approccio</a></li>
+          <li><a href="#progetti">02. Progetti</a></li>
+          <li><a href="#competenze">03. Competenze</a></li>
+          <li><a href="#contatti">04. Contatti</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <p class="hero__eyebrow">Dottore Magistrale in Informatica Umanistica · Università di Pisa</p>
+        <h1 id="hero-title" class="hero__title">
+          Progetto e sviluppo interfacce digitali in cui la tecnologia si adatta alle persone, non viceversa.
+        </h1>
+        <p class="hero__subtitle">
+          UX Research, Accessibilità Digitale (WCAG / Universal Design), Tecnologie Assistive e Sviluppo Frontend.
+        </p>
+        <div class="hero__actions">
+          <a href="#progetti" class="btn btn--primary">Esplora i progetti</a>
+          <a href="assets/CV_Daniele_Macchiarini.pdf" class="btn btn--secondary" download>Scarica CV (PDF)</a>
+          <a href="https://github.com/LinkinDan" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01. Approccio & Chi Sono -->
+    <section id="approccio" class="section" aria-labelledby="heading-approccio">
+      <div class="container">
+        <h2 id="heading-approccio" class="section__heading">
+          <span class="section__num" aria-hidden="true">01.</span> Approccio progettuale
+        </h2>
+        <div class="prose">
+          <p>
+            La mia formazione unisce <strong>ricerca empirica sull'usabilità</strong>, <strong>design inclusivo</strong> e <strong>sviluppo software frontend</strong>. Credo in un'informatica pragmatica e centrata sull'essere umano: invece di inseguire complessità tecnologiche fini a se stesse, lavoro per integrare strumenti esistenti in ecosistemi coerenti, comprensibili e accessibili.
+          </p>
+          <p>
+            Dalla progettazione di interfacce adattive per studenti con disabilità motorie e neurodivergenze (ADHD, autismo, DSA) fino alla conduzione di test di usabilità sul campo, il mio obiettivo è costruire prodotti digitali che abbattano le barriere cognitive, sensoriali e fisiche.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02. Progetti Selezionati -->
+    <section id="progetti" class="section section--alt" aria-labelledby="heading-progetti">
+      <div class="container">
+        <h2 id="heading-progetti" class="section__heading">
+          <span class="section__num" aria-hidden="true">02.</span> Progetti selezionati
+        </h2>
+
+        <div class="projects-grid">
+          <!-- Progetto 1: Orienta -->
+          <article class="project-card">
+            <div class="project-card__meta">
+              <span class="badge">Tesi Magistrale · Flagship Project</span>
+              <span class="project-card__year">2026</span>
+            </div>
+            <h3 class="project-card__title">
+              Orienta — Navigazione AR e Scanner AI per l'Accessibilità Universitaria
+            </h3>
+            <p class="project-card__summary">
+              Estensione di un'applicazione mobile dedicata all'orientamento e all'inclusione negli spazi dell'Università di Pisa, progettata secondo i principi dello <em>Universal Design</em>.
+            </p>
+            <dl class="project-details">
+              <div>
+                <dt>Problema</dt>
+                <dd>Difficoltà di orientamento fisico e sovraccarico cognitivo nella fruizione di avvisi e bacheche universitarie per studenti con disabilità motorie e neurodivergenze.</dd>
+              </div>
+              <div>
+                <dt>Soluzione Tecnica</dt>
+                <dd>Bussola indoor in Realtà Aumentata basata su ancoraggi QR (senza hardware fisso), scanner AI multimodale per semplificare i testi e salvarli in agenda, personalizzazione tipografica (<em>OpenDyslexic</em>, <em>Carlito</em>) e controllo granulare della sintesi vocale (TTS).</dd>
+              </div>
+              <div>
+                <dt>Validazione Empirica</dt>
+                <dd>Test di usabilità su 12 task con utenti reali (disabilità motorie, autismo, ADHD, DSA): punteggio medio <strong>SUS 86.0 / 100</strong> (Grado A+) e iterazione diretta sul codice per risolvere criticità di layout e label.</dd>
+              </div>
+            </dl>
+            <ul class="tag-list" aria-label="Tecnologie e metodologie utilizzate">
+              <li>React Native</li>
+              <li>Expo</li>
+              <li>Firebase</li>
+              <li>AR / Computer Vision</li>
+              <li>AI Multimodal</li>
+              <li>Usability Testing (SUS)</li>
             </ul>
-            <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+          </article>
+
+          <!-- Progetto 2: HygieneLife -->
+          <article class="project-card">
+            <div class="project-card__meta">
+              <span class="badge">Tecnologie Assistive · Live Demo</span>
+              <span class="project-card__year">2025</span>
+            </div>
+            <h3 class="project-card__title">
+              HygieneLife — Web App Multimodale in CAA per l'Autonomia Quotidiana
+            </h3>
+            <p class="project-card__summary">
+              Applicazione web responsive pensata per accompagnare bambini con disturbi dello spettro autistico (ASD), dislessia o disabilità cognitive nelle routine di igiene personale.
+            </p>
+            <dl class="project-details">
+              <div>
+                <dt>Approccio Inclusivo</dt>
+                <dd>Scomposizione delle attività quotidiane (lavarsi mani, denti, doccia, vestirsi) in sequenze visive prevedibili basate sulla Comunicazione Aumentativa e Alternativa (CAA).</dd>
+              </div>
+              <div>
+                <dt>Caratteristiche</dt>
+                <dd>Integrazione di pittogrammi ARASAAC (licenza CC), tipografia ad alta leggibilità (<em>OpenDyslexic</em>), feedback sonori non invasivi e guide vocali step-by-step.</dd>
+              </div>
+            </dl>
+            <ul class="tag-list" aria-label="Tecnologie e metodologie utilizzate">
+              <li>HTML5 Semantico</li>
+              <li>CSS3 Responsive</li>
+              <li>JavaScript</li>
+              <li>CAA / ARASAAC</li>
+              <li>Accessibilità Cognitiva</li>
+            </ul>
+            <div class="project-card__links">
+              <a href="https://linkindan.github.io/hygienelife/" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">
+                Apri Live Demo
+              </a>
+              <a href="https://github.com/LinkinDan/hygienelife" class="btn btn--secondary btn--sm" target="_blank" rel="noopener noreferrer">
+                Codice & Relazione
+              </a>
+            </div>
+          </article>
+
+          <!-- Progetto 3: Valutazione Usabilità -->
+          <article class="project-card">
+            <div class="project-card__meta">
+              <span class="badge">UX Research & Evaluation</span>
+              <span class="project-card__year">2025</span>
+            </div>
+            <h3 class="project-card__title">
+              Valutazione Euristica e Usability Testing Empirico
+            </h3>
+            <p class="project-card__summary">
+              Studio completo di valutazione dell'usabilità su un'applicazione web articolato in fase ispettiva e sperimentazione con utenti, sviluppato per il corso di <em>Progettazione di Interfacce e Valutazione dell'Usabilità</em>.
+            </p>
+            <dl class="project-details">
+              <div>
+                <dt>Fase 1 · Ispezione</dt>
+                <dd>Valutazione euristica basata sui 10 principi di Jakob Nielsen con classificazione della severità dei problemi e proposte di redesign dell'architettura informativa.</dd>
+              </div>
+              <div>
+                <dt>Fase 2 · Test con Utenti</dt>
+                <dd>Progettazione dei task sperimentali, protocollo <em>Think-Aloud</em>, misurazione di efficacia (tasso di completamento, errori) ed efficienza (tempi), questionario SUS e verifica statistica dei risultati (intervalli di confidenza al 95% e t-test).</dd>
+              </div>
+            </dl>
+            <ul class="tag-list" aria-label="Tecnologie e metodologie utilizzate">
+              <li>Euristiche di Nielsen</li>
+              <li>Think-Aloud Protocol</li>
+              <li>System Usability Scale</li>
+              <li>Analisi Statistica</li>
+              <li>Wireframing & Redesign</li>
+            </ul>
+          </article>
         </div>
-        
-        <!-- menu dropdown su dispositivi mobili -->
-        <div class="dropdown" id="mobileMenu">
-            <a href="about.html">About</a>
-            <a href="HygieneLife.pdf">Presentazione</a>
+      </div>
+    </section>
+
+    <!-- 03. Competenze & Formazione -->
+    <section id="competenze" class="section" aria-labelledby="heading-competenze">
+      <div class="container">
+        <h2 id="heading-competenze" class="section__heading">
+          <span class="section__num" aria-hidden="true">03.</span> Competenze e formazione
+        </h2>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <h3>UX & Usability Research</h3>
+            <ul>
+              <li>Test di usabilità con utenti reali e protocollo Think-Aloud</li>
+              <li>Valutazione euristica (Nielsen) e cognitive walkthrough</li>
+              <li>Metriche quantitative (SUS, task completion, time-on-task)</li>
+              <li>Architettura dell'informazione e prototipazione</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Accessibilità & Assistive Tech</h3>
+            <ul>
+              <li>Standard WCAG 2.1 / 2.2 (livelli AA e AAA) e linee guida AgID</li>
+              <li>Universal Design for Learning (UDL) e neurodivergenze</li>
+              <li>Navigazione da tastiera, ARIA landmark e screen reader</li>
+              <li>Comunicazione Aumentativa e Alternativa (CAA) e TTS</li>
+            </ul>
+          </div>
+
+          <div class="skill-group">
+            <h3>Frontend & Sviluppo</h3>
+            <ul>
+              <li>HTML5 semantico, CSS3 moderno, JavaScript (ES6+)</li>
+              <li>React, React Native, Expo, Node.js, Firebase</li>
+              <li>Python per analisi dati, NLP e pipeline sperimentali</li>
+              <li>Git, GitHub e integrazione API multimodali</li>
+            </ul>
+          </div>
         </div>
-    </header>
 
-    <main>
-        <h1>Benvenuti! Impariamo insieme alcune norme di igiene personale.</h1>
-        <section class="guide">
+        <div class="education-box">
+          <h3>Formazione Accademica</h3>
+          <ul class="education-list">
+            <li>
+              <strong>Laurea Magistrale in Informatica Umanistica</strong> — Università di Pisa (Novembre 2026) · Media ponderata: 29,56/30<br>
+              <span>Tesi: <em>Orientamento e accessibilità negli spazi universitari: implementazione di funzionalità di realtà aumentata e intelligenza artificiale nell'applicazione Orienta</em>.</span>
+            </li>
+            <li>
+              <strong>Laurea Triennale in Informatica Umanistica</strong> — Università di Pisa
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-            <a href="handwashing.html">
-                <div class="action">
-                    <div>
-                        <img src="materiale/icone_CAA/handwashing.png" alt="Icona che rappresenta il lavarsi le mani" class="icon">
-                    </div>
-                    <div>
-                        <div class="button">Lavarsi le mani</div>
-                    </div>
-                </div>
-            </a>
+    <!-- 04. Contatti -->
+    <section id="contatti" class="section section--alt" aria-labelledby="heading-contatti">
+      <div class="container">
+        <h2 id="heading-contatti" class="section__heading">
+          <span class="section__num" aria-hidden="true">04.</span> Contatti
+        </h2>
+        <div class="prose">
+          <p>
+            Sono alla ricerca di opportunità professionali in ambito <strong>UX Engineering, Accessibilità Digitale, Usability Research e Sviluppo Frontend</strong> (in Toscana, ibrido o full-remote).
+          </p>
+        </div>
+        <ul class="contact-links">
+          <li>
+            <a href="mailto:daniele.macchiarini@gmail.com" class="btn btn--primary">Scrivimi una email</a>
+          </li>
+          <li>
+            <a href="https://github.com/LinkinDan" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">Profilo GitHub</a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">Profilo LinkedIn</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-            <a href="lavaredenti.html">
-                <div class="action">
-                    <div>
-                        <img src="materiale/icone_CAA/brushing-teeth.png" alt="Icona che rappresenta il lavarsi i denti" class="icon">
-                    </div>
-                    <div>
-                        <div class="button">Lavarsi i denti</div>
-                    </div>
-                </div>
-            </a>
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© 2026 Daniele Macchiarini · Progettato e sviluppato con attenzione all'accessibilità.</p>
+      <a href="#main-content">Torna all'inizio ↑</a>
+    </div>
+  </footer>
 
-            <a href="shower.html">
-                <div class="action">
-                    <div>
-                        <img src="materiale/icone_CAA/shower.png" alt="Icona che rappresenta il fare la doccia" class="icon">
-                    </div>
-                    <div>
-                        <div class="button">Fare la doccia</div>
-                    </div>
-                </div>
-            </a>
-
-            <a href="nails.html">
-                <div class="action">
-                    <div>
-                        <img src="materiale/icone_CAA/tagliare-unghie.png" alt="Icona che rappresenta il tagliarsi le unghie" class="icon">
-                    </div>
-                    <div>
-                        <div class="button">Cura delle unghie</div>
-                    </div>
-                </div>
-            </a>
-
-            <a href="fazzoletto.html">
-                <div class="action">
-                    <div>
-                        <img src="materiale/icone_CAA/soffiare-naso.png" alt="Icona che rappresenta il soffiarsi il naso con un fazzoletto" class="icon">
-                    </div>
-                    <div>
-                        <div class="button">Uso del fazzoletto</div>
-                    </div>
-                </div>
-            </a>
-
-            <a href="abbigliamento.html">
-                <div class="action">
-                    <div>
-                        <img src="materiale/icone_CAA/maglietta.png" alt="Icona che rappresenta una maglietta" class="icon">
-                    </div>
-                    <div>
-                        <div class="button">Abbigliamento pulito</div>
-                    </div>
-                </div>
-            </a>
-
-        </section>
-
-    </main>
-    <br>
-    <br>
-
-    <footer>
-        <p>2024 - HygieneLife</p>
-        <p>I simboli pittografici utilizzati sono di proprietà del governo di Aragona e sono stati creati da Sergio Palao per <a href="http://www.arasaac.org">ARASAAC</a>, che li distribuisce sotto <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.it">Licenza Creative Commons BY-NC-SA</a>.</p>
-    </footer>
-
-    <script src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
