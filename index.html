@@ -147,7 +147,7 @@
               HygieneLife — Web App Multimodale in CAA per l'Autonomia Quotidiana
             </h3>
             <p class="project-card__summary">
-              Applicazione web responsive sviluppata per il corso di <em>Tecnologie Assistive per la Didattica</em>, pensata per accompagnare bambini con disturbi dello spettro autistico (ASD), dislessia o disabilità cognitive nelle routine di igiene personale.
+              Applicazione web responsive pensata per accompagnare bambini con disturbi dello spettro autistico (ASD), dislessia o disabilità cognitive nelle routine di igiene personale.
             </p>
             <dl class="project-details">
               <div>
@@ -176,38 +176,97 @@
             </div>
           </article>
 
-          <!-- Progetto 3: Valutazione Usabilità -->
+          <!-- Progetto 3: Laboratorio Completo di UX, Progettazione, Accessibilità & Valutazione Usabilità -->
           <article class="project-card">
             <div class="project-card__meta">
-              <span class="badge">UX Research & Evaluation</span>
-              <span class="project-card__year">2025</span>
+              <span class="badge">UX Research, Design & Accessibility · 6 Laboratori</span>
+              <span class="project-card__year">2024 – 2025</span>
             </div>
             <h3 class="project-card__title">
-              Valutazione Euristica e Usability Testing Empirico
+              Progettazione di Interfacce e Valutazione dell'Usabilità — Portfolio Esercitazioni
             </h3>
             <p class="project-card__summary">
-              Studio completo di valutazione dell'usabilità su un'applicazione web articolato in fase ispettiva e sperimentazione con utenti, sviluppato per il corso di <em>Progettazione di Interfacce e Valutazione dell'Usabilità</em>.
+              Percorso laboratoriale articolato in <strong>6 esercitazioni pratiche</strong> per il corso di <em>Progettazione di Interfacce e Valutazione dell'Usabilità</em> (Università di Pisa), dal visual design e dalla modellazione formale dei task fino allo sviluppo responsive, all'explainable AI, ai test empirici con utenti e alla validazione WCAG dei documenti.
             </p>
-            <dl class="project-details">
-              <div>
-                <dt>Fase 1 · Ispezione</dt>
-                <dd>Valutazione euristica basata sui 10 principi di Jakob Nielsen con classificazione della severità dei problemi e proposte di redesign dell'architettura informativa.</dd>
-              </div>
-              <div>
-                <dt>Fase 2 · Test con Utenti</dt>
-                <dd>Progettazione dei task sperimentali, protocollo <em>Think-Aloud</em>, misurazione di efficacia (tasso di completamento, errori) ed efficienza (tempi), questionario SUS e verifica statistica dei risultati (intervalli di confidenza al 95% e t-test).</dd>
-              </div>
-            </dl>
+
+            <ol class="lab-list">
+              <li class="lab-item">
+                <div class="lab-item__header">
+                  <strong>01. Visual Design, Information Visualization & Debugging CSS</strong>
+                  <div class="lab-item__links">
+                    <a href="assets/Es1_VisualDesign_InfoVis_CSS.pdf" class="lab-item__link" target="_blank" rel="noopener noreferrer">Slide (PDF) ↗</a>
+                  </div>
+                </div>
+                <p>Analisi critica di interfacce reali secondo i principi della Gestalt, affordance e feedforward (<em>Gmail</em>, <em>Airbnb</em>, <em>Archidekt</em>, <em>Yale School of Art</em>, <em>Temu</em>), rassegna di tecniche InfoVis (<em>Focus+Context</em>, <em>Treemap</em>, <em>Heatmap</em>, reti e alberi) e correzione dal vivo tramite DevTools di bug di layout CSS sulla navbar di <em>CPM Music Institute</em>.</p>
+              </li>
+
+              <li class="lab-item">
+                <div class="lab-item__header">
+                  <strong>02. Progettazione Centrata sull'Utente & Task Modeling (Cards Collector)</strong>
+                  <div class="lab-item__links">
+                    <a href="assets/Es2_Progettazione_CardsCollector_CTT.pdf" class="lab-item__link" target="_blank" rel="noopener noreferrer">Slide (PDF) ↗</a>
+                  </div>
+                </div>
+                <p>Ideazione della web app <em>Cards Collector</em> a partire da 3 scenari d'uso e task analysis differenziata per utenti ospiti e registrati; modellazione gerarchica formale in <strong>ConcurTaskTrees (CTTE)</strong>, creazione dei mockup e verifica puntuale di coerenza tra modello dei task e interfaccia.</p>
+              </li>
+
+              <li class="lab-item">
+                <div class="lab-item__header">
+                  <strong>03. Sviluppo Responsive Multi-Dispositivo (Cards Collector)</strong>
+                  <div class="lab-item__links">
+                    <a href="https://linkindan.github.io/cards-collector/" class="lab-item__link" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                    <a href="https://github.com/LinkinDan/cards-collector" class="lab-item__link" target="_blank" rel="noopener noreferrer">Codice ↗</a>
+                    <a href="assets/Es3_ResponsiveDesign_CardsCollector.pdf" class="lab-item__link" target="_blank" rel="noopener noreferrer">Slide (PDF) ↗</a>
+                  </div>
+                </div>
+                <p>Implementazione in <strong>HTML5, CSS3 e JavaScript</strong> su 3 breakpoint (Desktop, Tablet, Smartphone) con layout adattivi (<code>CSS Grid</code> e <code>Flexbox</code>), menu hamburger su mobile, zoom interattivo riservato al desktop e acquisizione diretta tramite fotocamera su smartphone (<code>capture="environment"</code>).</p>
+              </li>
+
+              <li class="lab-item">
+                <div class="lab-item__header">
+                  <strong>04. Programmazione Trigger-Action & Risoluzione Conflitti Smart Home</strong>
+                  <div class="lab-item__links">
+                    <a href="assets/Es4_TriggerAction_RuleBot_ExplainTAP.pdf" class="lab-item__link" target="_blank" rel="noopener noreferrer">Slide (PDF) ↗</a>
+                  </div>
+                </div>
+                <p>Analisi comparativa tra interazione conversazionale (<strong>RuleBot</strong>) e visuale (<strong>ExplainTAP</strong>, CNR-ISTI) nella diagnosi e risoluzione di catene dirette, catene indirette e conflitti con obiettivi di risparmio energetico e benessere domestico.</p>
+              </li>
+
+              <li class="lab-item">
+                <div class="lab-item__header">
+                  <strong>05. Valutazione Euristica & Usability Testing Empirico — Spotify Web</strong>
+                  <div class="lab-item__links">
+                    <a href="assets/Es5_ValutazioneEuristica_Spotify.pdf" class="lab-item__link" target="_blank" rel="noopener noreferrer">Valutazione Euristica (PDF) ↗</a>
+                    <a href="assets/Es5_UserTest_Statistiche_Spotify.pdf" class="lab-item__link" target="_blank" rel="noopener noreferrer">User Test & Statistiche (PDF) ↗</a>
+                  </div>
+                </div>
+                <p>Ispezione di <code>open.spotify.com</code> secondo le euristiche di Nielsen (<em>Prevenzione dell'errore</em>, <em>Corrispondenza col mondo reale</em>, <em>Controllo e libertà</em>) e sperimentazione su 5 task con 6 utenti (18–60 anni): punteggio medio <strong>SUS 70.8 / 100</strong>, intervalli di confidenza al 95%, <em>t-test</em> a due code (536s vs 1019s per familiarità tecnologica) e analisi tematica.</p>
+              </li>
+
+              <li class="lab-item">
+                <div class="lab-item__header">
+                  <strong>06. Validazione & Remediation Accessibilità Documenti PDF (WCAG 2.1)</strong>
+                  <div class="lab-item__links">
+                    <a href="assets/Es6_Accessibilita_PDF_WCAG.pdf" class="lab-item__link" target="_blank" rel="noopener noreferrer">Slide (PDF) ↗</a>
+                  </div>
+                </div>
+                <p>Audit di 5 documenti PDF istituzionali su 7 criteri di successo WCAG (tag strutturali, ordine di lettura e tabulazione, titoli, lingua naturale, gerarchia dei titoli) tramite <strong>MAUVE++</strong>, <strong>AChecker</strong> e <strong>PAVE</strong>, correzione diretta dei metadati (criteri PDF16 e PDF18) fino al 100% di conformità e valutazione comparativa dell'usabilità dei tre validatori.</p>
+              </li>
+            </ol>
+
             <ul class="tag-list" aria-label="Tecnologie e metodologie utilizzate">
               <li>Euristiche di Nielsen</li>
-              <li>Think-Aloud Protocol</li>
-              <li>System Usability Scale</li>
-              <li>Analisi Statistica</li>
-              <li>Wireframing & Redesign</li>
+              <li>Usability Testing & SUS</li>
+              <li>Analisi Statistica (t-test)</li>
+              <li>ConcurTaskTrees (CTTE)</li>
+              <li>Responsive CSS Grid</li>
+              <li>Accessibilità PDF (WCAG 2.1)</li>
+              <li>Trigger-Action / XAI</li>
             </ul>
           </article>
 
-          
+
+
         </div>
       </div>
     </section>
@@ -263,10 +322,7 @@
               <p class="timeline__desc">
                 <strong>Tesi:</strong> <em>Orientamento e accessibilità negli spazi universitari: implementazione di funzionalità di realtà aumentata e intelligenza artificiale nell'applicazione Orienta</em>.
               </p>
-              <p class="timeline__desc">
-                <strong>Descrizione:</strong> Progettazione e validazione sul campo di un sistema di navigazione indoor in Realtà Aumentata, scanner AI multimodale per la semplificazione degli avvisi e interfaccia adattiva (tipografia accessibile e TTS) dedicata a studenti con disabilità motorie e neurodivergenze.
-              </p>
-              <p class="timeline__meta">Relatori: Prof.ssa Susanna Pelagatti, Prof. Stefano Chessa e Dott.ssa Camilla Poggianti</p>
+              <p class="timeline__meta">Relatori: Susanna Pelagatti, Stefano Chessa e Camilla Poggianti</p>
               <a href="https://etd.adm.unipi.it/theses/available/etd-10132026-154243/" class="timeline__link" target="_blank" rel="noopener noreferrer">
                 Consulta la tesi <span aria-hidden="true">↗</span>
               </a>
@@ -278,12 +334,9 @@
               <h4 class="timeline__title">Laurea Triennale in Informatica Umanistica</h4>
               <p class="timeline__institution">Università di Pisa</p>
               <p class="timeline__desc">
-                <strong>Tesi:</strong> <em>Il Glossario della Rievocazione: la piattaforma per un testo collaborativo</em>.
+                <strong>Tesi:</strong> <em>Il Glossario della Rievocazione: la piattaforma per un testo collaborativo</em> — piattaforma web ipertestuale e collaborativa per l'Associazione Italiana di Public History (AIPH).
               </p>
-              <p class="timeline__desc">
-                <strong>Descrizione:</strong> Sviluppo in WordPress del portale web per il glossario dell'Associazione Italiana di Public History (AIPH), trasformato da PDF statico in un ipertesto navigabile, illustrato e collaborativo (ricerca full-text, commenti moderati e bibliografia automatizzata tramite Zotero), progettato per essere gestito autonomamente da redattori non tecnici.
-              </p>
-              <p class="timeline__meta">Relatori: Prof. Vittore Casarosa e Prof.ssa Enrica Salvatori</p>
+              <p class="timeline__meta">Relatori: Vittore Casarosa ed Enrica Salvatori</p>
             </li>
           </ol>
         </div>
